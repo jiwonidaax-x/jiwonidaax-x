@@ -20,7 +20,6 @@
 
 
 # :mailbox_with_mail: Contacts
-[![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=github&link=https://jiwonidaax-x.netlify.app/)](https://jiwonidaax-x.netlify.app/)
 [![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:jgb07012@gmail.com)](mailto:jgb07012@gmail.com)
 
 <!--
